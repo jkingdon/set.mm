@@ -185386,6 +185386,30 @@ $)
     $}
   $}
 
+  ${
+    $d i k n w x z .^ $.  $d i k n w x y z .1. $.  $d k B $.  $d i k w x z G $.
+    $d f i k n w x y z I $.  $d k x y N $.  $d i k n w x y z ph $.  $d f y R $.
+    $d i k n w x y z D $.  $d i k w x z P $.  $d i k n w x z V $.
+    $d f i k n w x y z .0. $.  $d f k n w x y z X $.  $d f i k w x y z Y $.
+    $d i k y W $.  $d k w x z .x. $.
+    mplcoe1.p $e |- P = ( I mPoly R ) $.
+    mplcoe1.z $e |- .0. = ( 0g ` R ) $.
+    mplcoe1.o $e |- .1. = ( 1r ` R ) $.
+    mplcoe1fi.i $e |- ( ph -> I e. Fin ) $.
+    ${
+      mplcoe1.b $e |- B = ( Base ` P ) $.
+      mplcoe1.n $e |- .x. = ( .s ` P ) $.
+      mplcoe1.r $e |- ( ph -> R e. Ring ) $.
+      mplcoe1.x $e |- ( ph -> X e. B ) $.
+      $( Decompose a polynomial into a finite sum of monomials.  (Contributed
+         by Mario Carneiro, 9-Jan-2015.) $)
+      mplcoe1fi $p |- ( ph -> X = ( P gsum ( k e. ( NN0 ^m I ) |->
+          ( ( X ` k ) .x. ( y e. ( NN0 ^m I )
+          |-> if ( y = k , .1. , .0. ) ) ) ) ) ) $=
+        ? $.
+    $}
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
