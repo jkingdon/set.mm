@@ -186633,6 +186633,55 @@ $)
         DACDINQUAYDCHRYGVQWAUXKAUWGUWQUWIWAUWFUWSGHUVAUUCUWJSCUWSHRUXMYHYEWDVDY
         IYJYKYLYM $.
     $}
+
+    $d G y $.  $d V y $.  $d .^ y $.
+    ${
+      $d G l $.  $d V l $.  $d Y l y $.  $d .^ l $.  $d ph l y $.
+      mplcoe5.r $e |- ( ph -> R e. Ring ) $.
+      mplcoe5fi.y $e |- ( ph -> Y e. ( NN0 ^m I ) ) $.
+      mplcoe5.c $e |- ( ph -> A. x e. I A. y e. I
+                               ( ( V ` y ) ( +g ` G ) ( V ` x ) )
+                                = ( ( V ` x ) ( +g ` G ) ( V ` y ) ) ) $.
+      ${
+        $d .^ k l x y $.  $d G k l x y $.  $d I x y $.  $d S k l x y $.
+        $d V k l x y $.  $d Y k l x y $.  $d k l ph x y $.
+        mplcoe5.s $e |- ( ph -> S C_ I ) $.
+        $( Lemma for ~ mplcoe5fi .  (Contributed by AV, 7-Oct-2019.) $)
+        mplcoe5filem $p |- ( ph
+            -> ran ( k e. S |-> ( ( Y ` k ) .^ ( V ` k ) ) )
+              C_ ( ( Cntz ` G ) ` ran ( k e. S
+              |-> ( ( Y ` k ) .^ ( V ` k ) ) ) ) ) $=
+          ( vl cv cfv co cmpt crn ccntz wss cplusg wceq wral wcel wi cvv wb vex
+          wrex eqid elrnmpt fveq2 oveq12d eqeq2d cbvrexvw wa cbs cmulr mgpplusg
+          mp1i eqcomi csrg crg mplringfid ringsrg syl adantr mgpbas ringmgp cn0
+          cmnd sseld imdistani cmap wf elmapi ffvelcdmda cfn mvrclfi mulgnn0cld
+          sselda adantlr syldan oveq2d oveq1d rspc2v anim12dan syl11 expd mpcom
+          eqeq12d impl srgpcomp oveq12 ancoms syl5ibrcom rexlimdva com23 sylbid
+          biimtrid imp32 ralrimivva eleqtrdi fmpttd frnd sscntz syl2anc mpbird
+          ) AHFHUGZMUHZYBLUHZIUIZUJZUKZYGJULUHZUHUMZBUGZCUGZJUNUHZUIZYKYJYLUIZU
+          OZCYGUPBYGUPZAYOBCYGYGAYJYGUQZYKYGUQZYOAYQYJYEUOZHFVBZYRYOURYJUSUQYQY
+          TUTABVAHFYEYJYFUSYFVCZVDVMAYRYTYOAYRYKYEUOZHFVBZYTYOURZYKUSUQYRUUCUTA
+          CVAHFYEYKYFUSUUAVDVMUUCYKUFUGZMUHZUUELUHZIUIZUOZUFFVBAUUDUUBUUIHUFFYB
+          UUEUOZYEUUHYKUUJYCUUFYDUUGIYBUUEMVEYBUUELVEVFVGVHAUUIUUDUFFAUUEFUQZVI
+          ZYTUUIYOUULYSUUIYOURHFUULYBFUQZVIZYSUUIYOUUNYOYSUUIVIZYEUUHYLUIZUUHYE
+          YLUIZUOUUNUUHYDDDVJUHZYLIJYCUURVCZDVKUHZYLDUUTJSUUTVCVLVNZSTUULDVOUQZ
+          UUMAUVBUUKADVPUQZUVBADEKORUBVQZDVRVSVTVTZUULUUHUURUQUUMUULUURIJUUFUUG
+          UURDJSUUSWAZTAJWDUQZUUKAUVCUVGUVDDJSWBVSZVTUULAUUEKUQZVIUUFWCUQZAUUKU
+          VIAFKUUEUEWEWFAKWCUUEMAMWCKWGUIUQKWCMWHUCMWCKWIVSZWJVSZUULUURDEKLUUEO
+          UAUUSAKWKUQZUUKRVTAEVPUQZUUKUBVTAFKUUEUEWNZWLZWMVTAUUMYDUURUQUUKAUUMV
+          IZUURDEKLYBOUAUUSAUVMUUMRVTAUVNUUMUBVTAFKYBUEWNZWLZWOZAUUMYCWCUQZUUKA
+          UUMYBKUQZUWAUVRAKWCYBMUVKWJZWPWOUUNYDUUGDUURYLIJUUFUUSUVASTUVEUVTUULU
+          UGUURUQUUMUVPVTUULUVJUUMUVLVTAUUKUUMYDUUGYLUIZUUGYDYLUIZUOZYKLUHZYJLU
+          HZYLUIZUWHUWGYLUIZUOZCKUPBKUPZAUUKUUMVIZUWFURUDUWLAUWMUWFUVIUWBVIUWLU
+          WFAUWMVIUWKUWFUWGUUGYLUIZUUGUWGYLUIZUOBCUUEYBKKYJUUEUOZUWIUWNUWJUWOUW
+          PUWHUUGUWGYLYJUUELVEZWQUWPUWHUUGUWGYLUWQWRXDYKYBUOZUWNUWDUWOUWEUWRUWG
+          YDUUGYLYKYBLVEZWRUWRUWGYDUUGYLUWSWQXDWSAUUKUVIUUMUWBUVOUVRWTXAXBXCXEX
+          FXFUUOYMUUPYNUUQYJYEYKUUHYLXGUUIYSYNUUQUOYKUUHYJYEYLXGXHXDXIXBXJXKXJX
+          MXLXKXLXNXOAYGJVJUHZUMZUXAYIYPUTAFUWTYFAHFYEUWTUVQUWTIJYCYDUWTVCZTAUV
+          GUUMUVHVTUVQAUWBVIUWAAUUMUWBAFKYBUEWEWFUWCVSUVQYDUURUWTUVSUVFXPWMXQXR
+          ZUXCBCUWTYLYGYGJYHUXBYLVCYHVCXSXTYA $.
+      $}
+    $}
   $}
 
 
