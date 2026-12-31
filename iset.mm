@@ -187452,6 +187452,30 @@ $)
   $}
 
   ${
+    evlslem2.p $e |- P = ( I mPoly R ) $.
+    evlslem2.b $e |- B = ( Base ` P ) $.
+    evlslem2.m $e |- .x. = ( .r ` S ) $.
+    evlslem2.z $e |- .0. = ( 0g ` R ) $.
+    evlslem2fi.i $e |- ( ph -> I e. Fin ) $.
+    evlslem2.r $e |- ( ph -> R e. CRing ) $.
+    evlslem2.s $e |- ( ph -> S e. CRing ) $.
+    evlslem2.e1 $e |- ( ph -> E e. ( P GrpHom S ) ) $.
+    evlslem2.e2 $e |- ( ( ph /\ ( ( x e. B /\ y e. B )
+      /\ ( j e. ( NN0 ^m I ) /\ i e. ( NN0 ^m I ) ) ) )
+      -> ( E ` ( k e. ( NN0 ^m I ) |->
+      if ( k = ( j oF + i ) , ( ( x ` j ) ( .r ` R ) ( y ` i ) ) , .0. ) ) )
+      = ( ( E ` ( k e. ( NN0 ^m I ) |-> if ( k = j ,
+      ( x ` j ) , .0. ) ) ) .x. ( E ` ( k e. ( NN0 ^m I ) |->
+      if ( k = i , ( y ` i ) , .0. ) ) ) ) ) $.
+    $( A linear function on the polynomial ring which is multiplicative on
+       scaled monomials is generally multiplicative.  (Contributed by Stefan
+       O'Rear, 9-Mar-2015.)  (Revised by AV, 11-Apr-2024.) $)
+    evlslem2fi $p |- ( ( ph /\ ( x e. B /\ y e. B ) ) ->
+        ( E ` ( x ( .r ` P ) y ) ) = ( ( E ` x ) .x. ( E ` y ) ) ) $=
+      ? $.
+  $}
+
+  ${
     $d I a $.  $d I b f g i r s w x $.  $d Q b $.  $d R b $.  $d S a $.
     $d S b f i r s w x $.  $d X b $.
     $( Well-behaved binary operation property of ` evalSub ` .  (Contributed by
